@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    color: #fff;
+    background: #1f242d;
+}
+
+.project-page-header {
+    padding: 1.25rem 5%;
+    background: #000;
+}
+
+.project-back-link {
+    color: #00ffff;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.project-back-link:hover {
+    text-decoration: underline;
+}
+
+.project-detail {
+    width: min(1100px, 100%);
+    margin: 0 auto;
+    padding: 2rem 1.5rem 5rem;
+}
+
+.project-detail h1 {
+    margin: 0 0 2rem;
+    font-size: clamp(2.25rem, 6vw, 4rem);
+    text-align: center;
+}
+
+.project-image-carousel {
+    margin: 0 -1.5rem 3rem;
+}
+
+.project-image-carousel .carousel-slide img {
+    object-fit: cover;
+}
+
+.project-information {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem 3rem;
+}
+
+.project-information section {
+    min-width: 0;
+}
+
+.project-information h2 {
+    margin: 0 0 .75rem;
+    color: #00ffff;
+    font-size: 1.35rem;
+}
+
+.project-information p {
+    margin: 0;
+    line-height: 1.7;
+}
+
+.project-information a {
+    color: #00ffff;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    .project-page-header {
+        padding: 1rem 5%;
+    }
+
+    .project-detail {
+        padding: 1.5rem 1rem 3rem;
+    }
+
+    .project-detail h1 {
+        margin-bottom: 1.5rem;
+    }
+
+    .project-image-carousel {
+        margin: 0 -1rem 2rem;
+    }
+
+    .project-information {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}

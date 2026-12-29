@@ -8,6 +8,7 @@
     <title>Animated Portfolio Website</title>
     <link href='https://cdn.boxicons.com/3.0.7/fonts/basic/boxicons.min.css' rel='stylesheet'>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="project-carousel.css">
 </head>
 
 <body>
@@ -32,9 +33,7 @@
           <p>I design modern (web)applications that help organizations achieve their goals.</p>
           <a href="/documents/EB_CV2.pdf" download="ExauceBeto_CV.pdf" class="btn">Download CV</a>
       </div>
-      <div class="home-img">
-          <img src="images/ProfielEB.png" alt="">
-      </div>
+
   </section>
 
   <!-- About Section -->
@@ -45,19 +44,17 @@
       <div class="about-content">
           <h2 class="heading">About <span>Me</span></h2>
           <h3>Who am I?</h3>
-          <p>My name is Exaucé Beto and I am a student at the Rotterdam Academy of Software Development.
-              I have a passion for design but and a strong interest in digital environments.
-              This combination allows me to create innovative solutions that are visually appealing and user-friendly.
+          <p>My name is Exaucé Beto and I'm a student at the Rotterdam Academy of Software Development.
+              I have a passion for design but also a strong interest in digital environments.
           </p>
           <h3>Where did I start?</h3>
           <p>I started my educational journey as a graphic designer at the Da Vinci College in Dordrecht.
-              One of the many projects I worked on, was a UI of a website and an application.
+              One of the many projects I worked on, was the UI of a website and application.
               Working on these projects, motivated me to learn more about creating websites and applications.
           </p>
           <h3>Where am I going?</h3>
           <p>I am currently a student at the Rotterdam Academy of Software Development.
-              This school taught me a lot about how to handle projects and what it takes to be a successful developer.
-              In the future, I plan to combine creativity with technical skills in order to create value.
+              In the future, I plan to combine creativity with technical skills in order to create value for others.
           </p>
       </div>
   </section>
@@ -65,155 +62,95 @@
   <!-- Skills Section -->
   <section class="skills" id="skills">
       <h2 class="heading">My <span>Skills</span></h2>
-      <br><br><br>
-
-      <div class="skills-row">
-          <div class="skills-column">
-              <h3 class="title">Coding Skills</h3>
-
-              <div class="skills-box">
-                  <div class="skills-content">
-                      <div class="progress">
-                          <h3>HTML</h3>
-                          <div class="bar"><span></span></div>
-                      </div>
-
-                      <div class="progress">
-                          <h3>CSS</h3>
-                          <div class="bar"><span></span></div>
-                      </div>
-
-                      <div class="progress">
-                          <h3>JavaScript</h3>
-                          <div class="bar"><span></span></div>
-                      </div>
-
-                      <div class="progress">
-                          <h3>Python</h3>
-                          <div class="bar"><span></span></div>
-                      </div>
-
-                      <div class="progress">
-                          <h3>React</h3>
-                          <div class="bar"><span></span></div>
-                      </div>
-
-                      <div class="progress">
-                          <h3>React-Native</h3>
-                          <div class="bar"><span></span></div>
-                      </div>
-
-                      <div class="progress">
-                          <h3>SQL</h3>
-                          <div class="bar"><span></span></div>
-                      </div>
-                  </div>
-              </div>
-          </div>
-
-          <div class="skills-column">
-              <h3 class="title">Professional Skills</h3>
-
-              <div class="skills-box">
-                  <div class="skills-content">
-                      <div class="progress">
-                          <h3>Frontend Development</h3>
-                          <div class="bar"><span></span></div>
-                      </div>
-
-                      <div class="progress">
-                          <h3>Backend Development</h3>
-                          <div class="bar"><span></span></div>
-                      </div>
-
-                      <div class="progress">
-                          <h3>Mobile Development</h3>
-                          <div class="bar"><span></span></div>
-                      </div>
-
-                      <div class="progress">
-                          <h3>UI/UX Design</h3>
-                          <div class="bar"><span></span></div>
-                      </div>
-
-                      <div class="progress">
-                          <h3>Graphic Design</h3>
-                          <div class="bar"><span></span></div>
-                      </div>
-
-                      <div class="progress">
-                          <h3>SEO Marketing</h3>
-                          <div class="bar"><span></span></div>
-                      </div>
-
-                      <div class="progress">
-                          <h3>Content Marketing</h3>
-                          <div class="bar"><span></span></div>
-                      </div>
-                  </div>
-              </div>
-          </div>
+      <div class="skills-card-grid">
+          <article class="skill-card">
+              <h3>Development</h3>
+              <ul>
+                  <li>HTML, CSS and JavaScript</li>
+                  <li>Python</li>
+                  <li>SQL and ORM databases</li>
+                  <li>React</li>
+                  <li>PHP and Laravel</li>
+                  <li>GitHub</li>
+                  <li>WordPress</li>
+              </ul>
+          </article>
+          <article class="skill-card">
+              <h3>Design</h3>
+              <ul>
+                  <li>Adobe Illustrator</li>
+                  <li>Adobe Photoshop</li>
+                  <li>Adobe InDesign</li>
+                  <li>Canva</li>
+                  <li>CapCut</li>
+              </ul>
+          </article>
+          <article class="skill-card">
+              <h3>Professional skills</h3>
+              <ul>
+                  <li>Web/App development</li>
+                  <li>UI/UX design</li>
+                  <li>Graphic design</li>
+                  <li>Working on projects</li>
+                  <li>Structuring & Visualizing</li>
+                  <li>Working with AI</li>
+              </ul>
+          </article>
       </div>
-
   </section>
 
-  <!--Projects Section-->
-  <section class="portfolio" id="portfolio">
+  <!-- New Projects Slider -->
+  <section class="project-showcase" id="portfolio">
       <h2 class="heading">My Coding <span>Projects</span></h2>
-      <div class="portfolio-container">
-
-          <div class="portfolio-box">
-              <img src="images/stichtingaccessbeheer.png" alt="">
-              <div class="portfolio-layer">
-                  <h3>Stichting Accessibility</h3>
-                  <p>A platform that allows organisations to request a research to rate their website on WCAG 2.1 criteria.
-                      It also allows users to sign up for participation in the research.
-                      Lastly it has a dashboard for the admin to manage the requests and users.</p>
-                  <p>Used Technologies: Python, html, css, Javascript, SQLAlchemy, Jinja and Bootstrap.</p>
+      <div class="project-carousel" data-carousel aria-label="Project showcase">
+          <button class="carousel-arrow carousel-arrow-previous" type="button" data-carousel-previous aria-label="Previous project">&#8592;</button>
+          <div class="carousel-window" data-carousel-window>
+              <div class="carousel-track" data-carousel-track>
+                  <a class="carousel-slide project-slide" href="projects/stichting-accessibility.html">
+                      <img src="images/stichtingaccessbeheer.png" alt="Stichting Accessibility platform screenshot">
+                      <span class="project-slide-caption">
+                          <strong>Stichting Accessibility</strong>
+                          <span>Website accessibility research platform</span>
+                      </span>
+                  </a>
+                  <a class="carousel-slide project-slide" href="projects/foodsave.html">
+                      <img src="images/foodsavefullscreen.png" alt="FoodSave mobile application screenshot">
+                      <span class="project-slide-caption">
+                          <strong>FoodSave</strong>
+                          <span>Mobile app to reduce food waste</span>
+                      </span>
+                  </a>
+                  <a class="carousel-slide project-slide" href="projects/jsm-adviesbureau.html">
+                      <img src="images/jsmwebsite.png" alt="JSM Adviesbureau website screenshot">
+                      <span class="project-slide-caption">
+                          <strong>JSM Adviesbureau</strong>
+                          <span>Website for an advisory firm</span>
+                      </span>
+                  </a>
+                  <a class="carousel-slide project-slide" href="projects/movie-fanatics.html">
+                      <img src="images/moviewebsite.png" alt="Movie Fanatics website screenshot">
+                      <span class="project-slide-caption">
+                          <strong>Movie Fanatics</strong>
+                          <span>Discover movies and build a watchlist</span>
+                      </span>
+                  </a>
               </div>
           </div>
-
-          <div class="portfolio-box">
-              <img src="images/foodsavefullscreen.png" alt="">
-              <div class="portfolio-layer">
-                  <h3>FoodSave</h3>
-                  <p>A mobile application that allows users to save groceries to a personal list.
-                      Afterwords the user gets notifications and meal suggestions for products that are about to expire.</p>
-                  <p>Used Technologies: React-Native, Typescript, Test-Driven-Development, Google Cloud Vision API and TheMealDB API.</p>
-              </div>
-          </div>
-
-          <div class="portfolio-box">
-              <img src="images/jsmwebsite.png" alt="">
-              <div class="portfolio-layer">
-                  <h3>JSM Adviesbureau</h3>
-                  <p>A website for the company JSM Adviesbureau.</p>
-                  <p>Used Technologies: React, html, css, Javascript, CMS.</p>
-                  <a href="https://project-jsm-mu.vercel.app/"><i class='bx  bx-arrow-out-up-left-stroke-square'></i> </a>
-              </div>
-          </div>
-
-          <div class="portfolio-box">
-              <img src="images/moviewebsite.png" alt="">
-              <div class="portfolio-layer">
-                  <h3>Movie Fanatics</h3>
-                  <p>A website to search or discover movies and add them to a personal list.</p>
-                  <p>Used Technologies: React, html, css, Javascript, TheMovieDB API.</p>
-                  <a href="https://github.com/Exauce-1015127/movies/"><i class='bx  bx-arrow-out-up-left-stroke-square'></i> </a>
-              </div>
-          </div>
+          <button class="carousel-arrow carousel-arrow-next" type="button" data-carousel-next aria-label="Next project">&#8594;</button>
       </div>
-
+      <p class="carousel-status" data-carousel-status aria-live="polite"></p>
   </section>
 
   <!--Contact Section-->
   <section class="contact" id="contact">
     <h2 class="heading">Contact <span>Me</span></h2>
       <p>For questions or feedback, mail me on <a href="mailto:exauceb@hotmail.com">exauceb@hotmail.com</a> or message me on<a href="https://www.linkedin.com/in/exaucé-beto-5b13001b6">LinkedIn</a></p>
+  </section>
 
 
   <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
   <script src="script.js"></script>
+  <script src="project-slider.js"></script>
 </body>
 
 </html>

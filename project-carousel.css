@@ -1,0 +1,170 @@
+.project-showcase {
+    padding: 7rem 0 3rem;
+    background: #2e313c;
+    overflow: hidden;
+}
+
+.project-showcase .heading {
+    margin: 0 15px 3rem;
+}
+
+.project-showcase .heading span {
+    color: #00ffff;
+}
+
+.project-carousel {
+    position: relative;
+    width: 100%;
+}
+
+.carousel-window {
+    overflow: hidden;
+    touch-action: pan-y;
+}
+
+.carousel-track {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    transition: transform .5s ease;
+    will-change: transform;
+}
+
+.carousel-slide {
+    position: relative;
+    display: block;
+    flex: 0 0 min(58%, 700px);
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    border-radius: 1.5rem;
+    color: #fff;
+    background: #2e313c;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, .45);
+    text-decoration: none;
+    transform: scale(.92);
+    filter: brightness(.55) blur(2px);
+    transition: transform .5s ease, filter .5s ease;
+}
+
+.carousel-slide.is-active {
+    transform: scale(1);
+    filter: brightness(1);
+}
+
+.carousel-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.project-slide::after {
+    position: absolute;
+    inset: 35% 0 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, .9));
+    content: "";
+}
+
+.project-slide-caption {
+    position: absolute;
+    z-index: 1;
+    right: 1.5rem;
+    bottom: 1.25rem;
+    left: 1.5rem;
+    display: grid;
+    gap: .25rem;
+}
+
+.project-slide-caption strong {
+    font-size: clamp(1.25rem, 3vw, 2rem);
+}
+
+.project-slide-caption > span {
+    font-size: .95rem;
+}
+
+.carousel-arrow {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    display: grid;
+    width: 3rem;
+    height: 3rem;
+    place-items: center;
+    border: 0;
+    border-radius: 50%;
+    color: #1f242d;
+    background: #00ffff;
+    box-shadow: 0 0 .75rem rgba(0, 255, 255, .4);
+    font-size: 1.75rem;
+    line-height: 1;
+    cursor: pointer;
+    transform: translateY(-50%);
+}
+
+.carousel-arrow:hover {
+    background: #10c1c1;
+}
+
+.carousel-arrow-previous {
+    left: 1rem;
+}
+
+.carousel-arrow-next {
+    right: 1rem;
+}
+
+.carousel-status {
+    margin-top: 1.25rem;
+    color: #c8cbd1;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .project-showcase {
+        padding: 6rem 0 2.5rem;
+    }
+
+    .project-showcase .heading {
+        margin-bottom: 2rem;
+    }
+
+    .carousel-track {
+        gap: 1rem;
+    }
+
+    .carousel-slide {
+        flex-basis: 86%;
+        border-radius: 1rem;
+        transform: none;
+        filter: none;
+    }
+
+    .carousel-slide:not(.is-active) {
+        visibility: hidden;
+    }
+
+    .carousel-slide.is-active {
+        transform: none;
+    }
+
+    .carousel-arrow {
+        width: 2.5rem;
+        height: 2.5rem;
+        font-size: 1.5rem;
+    }
+
+    .carousel-arrow-previous {
+        left: .5rem;
+    }
+
+    .carousel-arrow-next {
+        right: .5rem;
+    }
+
+    .project-slide-caption {
+        right: 1rem;
+        bottom: 1rem;
+        left: 1rem;
+    }
+}
